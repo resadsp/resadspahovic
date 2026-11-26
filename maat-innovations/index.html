@@ -417,6 +417,8 @@
           <li>The till by shift: taken over and handed over by counting, every difference explained.</li>
           <li>Referrals written by doctors wait for booking in one place.</li>
           <li>A cancellation or no-show at once offers patients from the waiting list for the same service and doctor.</li>
+          <li>A weekly work schedule with suggested first and second shifts; „Doctor running late" moves the appointments and notifies the patients.</li>
+          <li>The screen refreshes itself when someone else changes something — no F5.</li>
         </ul>
       </div>
       <div class="prozor"><img src="slike/ponuda/recepcija.webp" width="1440" height="900" loading="lazy" alt="Front desk: the doctors' schedule by department and room for the whole day"></div>
@@ -431,6 +433,7 @@
           <li>Reports on structured forms — general, echocardiography, gynaecology, pregnancy, veins — with signature and stamp.</li>
           <li>The report as a PDF or full-screen in the consulting room, for the patient to see.</li>
           <li>The patient's chart with earlier reports from every department.</li>
+          <li>ICD-10 diagnoses, also when a report is amended; management adds a doctor's own report fields without a programmer.</li>
           <li>Lab orders and referrals straight from the appointment; services and prices come from the price list.</li>
         </ul>
       </div>
@@ -452,6 +455,9 @@
           <li>The report as a PDF, e-mailed to the patient; samples can be taken at home too.</li>
           <li>Westgard quality control, a delta check against the previous result and turnaround time against target — a result from a failed control is not released.</li>
           <li>Each reagent lot traces to every result and patient; the program says by which day new reagents must be ordered.</li>
+          <li>A finished test takes its reagent out of stock on its own (tests × amount per test); calibration and control runs are logged separately.</li>
+          <li>Microbiology reports: specimen, isolate and an S/I/R antibiogram per isolate, urine culture in the same tables — on a separate sheet.</li>
+          <li>The biochemist reviews and signs the report; partner laboratories with their own price list on screen.</li>
         </ul>
       </div>
       <div class="slike-dve">
@@ -527,13 +533,13 @@
       <div class="celina"><h3><i class="bi bi-calendar2-check"></i>Scheduling</h3><p>Online, by phone or at the front desk. The patient picks the service and the slot lasts as long as that service takes — computed from the doctor's real schedule and theatre availability.</p></div>
       <div class="celina"><h3><i class="bi bi-heart-pulse"></i>Clinical work</h3><p>A chart across every department, ICD-10 diagnoses, therapy, follow-up and referrals between doctors. The report comes out as a PDF with letterhead, stamp and signature — or on a screen in the consulting room.</p></div>
       <div class="celina"><h3><i class="bi bi-file-earmark-medical"></i>Specialist reports</h3><p>Structured forms where a blank page is not enough: cardiac ultrasound with 47 measurements, gynaecology and pregnancy, vein mapping of both legs entered by the technician who did the scan — with the images attached.</p></div>
-      <div class="celina"><h3><i class="bi bi-eyedropper"></i>Laboratory</h3><p>A catalogue of 1,200+ tests with its own price list, a barcode label per tube and analyser, results with reference ranges — values from the analyser arrive as a proposal the technician confirms.</p></div>
+      <div class="celina"><h3><i class="bi bi-eyedropper"></i>Laboratory</h3><p>A catalogue of 1,200+ tests with its own price list, a barcode label per tube and analyser, results with reference ranges — values from the analyser arrive as a proposal the technician confirms. Microbiology with antibiograms.</p></div>
       <div class="celina"><h3><i class="bi bi-hospital"></i>Surgical unit</h3><p>Theatre scheduling, with anaesthetist clearance required before a patient is admitted.</p></div>
       <div class="celina"><h3><i class="bi bi-house-heart"></i>Home visits</h3><p>Field orders, technician dispatch, therapy taken from the patient's own report at booking, materials from stock or a contracted pharmacy, and call-out settlement.</p></div>
       <div class="celina"><h3><i class="bi bi-cash-coin"></i>Billing</h3><p>Part payments, cash and card on the same invoice, discounts, and debt tracked over years. Money never passes through the system — the clinic takes payment at its own till and the system keeps the record.</p></div>
       <div class="celina"><h3><i class="bi bi-receipt"></i>Fiscal receipts</h3><p>Two registers — front desk and laboratory. A receipt for every payment, instalments and doorstep collections included; a refund is its own document.</p></div>
       <div class="celina"><h3><i class="bi bi-safe"></i>Till by shift</h3><p>Each shift takes over the till by counting it and hands it over the same way. A difference is never corrected quietly — it needs a note. The change float never counts as revenue.</p></div>
-      <div class="celina"><h3><i class="bi bi-box-seam"></i>Stock</h3><p>Inventory and goods receipt, with automatic deduction on every service — and the name of who took it out.</p></div>
+      <div class="celina"><h3><i class="bi bi-box-seam"></i>Stock</h3><p>Inventory and goods receipt, with automatic deduction on every service and test — reagent per test, calibration and control — and the name of who took it out.</p></div>
       <div class="celina"><h3><i class="bi bi-graph-up-arrow"></i>Management and finance</h3><p>Revenue by source, performance and earnings by doctor, fixed costs, pharmacy purchases as costs, and break-even per service.</p></div>
       <div class="celina"><h3><i class="bi bi-tools"></i>Equipment</h3><p>Service and calibration with due dates, depreciation, and return per device.</p></div>
       <div class="celina"><h3><i class="bi bi-patch-check"></i>Quality</h3><p>Incidents and corrective actions, laboratory quality control. The log cannot be deleted — auditors ask for it.</p></div>
@@ -617,10 +623,10 @@
       <div><i class="bi bi-person-badge"></i><h3>Everyone sees their own</h3><p>Rights by role: the lab technician does not see finance, the front desk cannot change doctors' reports, a patient sees only their own appointments and results.</p></div>
       <div><i class="bi bi-phone-vibrate"></i><h3>Two-factor sign-in</h3><p>A code from an app on the phone alongside the password, and automatic sign-out when the program is idle.</p></div>
       <div><i class="bi bi-journal-check"></i><h3>Access trail on charts</h3><p>Every chart opened leaves a record: who, what and when. A report can be written only once the appointment has started; opening it earlier takes a written reason, which stays in the trail. Patient reviews are visible to management only.</p></div>
-      <div><i class="bi bi-cloud-check"></i><h3>Backups</h3><p>They run on their own — encrypted, the database and attachments together — and stay with you. A restore does not touch existing data until the copy has been verified.</p></div>
+      <div><i class="bi bi-cloud-check"></i><h3>Backups</h3><p>They run on their own every night — encrypted, the database and attachments together — in three places, one inside the clinic, with an e-mail confirmation every morning. A restore is one button: the copy is verified first, and if the program does not come up afterwards, it rolls itself back.</p></div>
       <div><i class="bi bi-hdd-network"></i><h3>The data is yours</h3><p>The system is installed on your server and your domain, and stays there. We do not hold your database or a copy of your data.</p></div>
     </div>
-    <div class="beleska"><b>Updates</b>Over 2,500 automated checks run before any change ships, and each run counts every table before and after, so testing leaves no data behind. That does not mean bugs do not exist — it means work done for one clinic does not break what already works at another.</div>
+    <div class="beleska"><b>Updates</b>Over 6,000 automated checks run before any change ships, and each run counts every table before and after, so testing leaves no data behind. That does not mean bugs do not exist — it means work done for one clinic does not break what already works at another.</div>
   </div>
 </section>
 

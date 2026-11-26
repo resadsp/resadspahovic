@@ -417,6 +417,8 @@
           <li>Kasa po smenama: preuzimanje i predaja sa prebrojavanjem, svaka razlika uz objašnjenje.</li>
           <li>Uputi koje su lekari napisali čekaju zakazivanje na jednom mestu.</li>
           <li>Otkazan termin ili nedolazak odmah nudi pacijente sa liste čekanja za istu uslugu i lekara.</li>
+          <li>Nedeljni raspored rada sa predlogom prve i druge smene; „Lekar kasni" pomera termine i obaveštava pacijente.</li>
+          <li>Ekran se sam osvežava kad neko drugi nešto izmeni — bez F5.</li>
         </ul>
       </div>
       <div class="prozor"><img src="../slike/ponuda/recepcija.webp" width="1440" height="900" loading="lazy" alt="Recepcija: raspored lekara po odeljenjima i sobama za ceo dan"></div>
@@ -431,6 +433,7 @@
           <li>Izveštaj po obrascu — opšti pregled, ehokardiografija, ginekologija, pregled trudnice, vene — sa potpisom i pečatom.</li>
           <li>Nalaz kao PDF ili preko celog ekrana u ordinaciji, da ga pacijent vidi.</li>
           <li>Karton pacijenta sa ranijim nalazima sa svih odeljenja.</li>
+          <li>Dijagnoze po MKB-10 i pri izmeni izveštaja; uprava lekaru dodaje njegova polja izveštaja bez programera.</li>
           <li>Laboratorija i uput kolegi pravo iz termina; usluge i cene se povlače iz cenovnika.</li>
         </ul>
       </div>
@@ -452,6 +455,9 @@
           <li>Nalaz u PDF-u i slanje pacijentu mejlom; uzorkovanje i na kućnoj adresi.</li>
           <li>Kontrola kvaliteta po Westgard pravilima, delta provera prema ranijem nalazu i vreme izdavanja prema cilju — nalaz sa pale kontrole se ne objavljuje.</li>
           <li>Lot reagensa vodi do svakog nalaza i pacijenta; program kaže do kog dana treba naručiti nove reagense.</li>
+          <li>Završena analiza sama skida reagens iz magacina (broj testova × količina po testu); kalibracija i kontrola vode se posebno, sa dnevnikom.</li>
+          <li>Mikrobiološki nalaz: materijal, izolovano i antibiogram S/I/R po izolatu, urinokultura u istim tabelama — na posebnom papiru.</li>
+          <li>Biohemičar pregleda i potpisuje nalaz; partnerske laboratorije sa svojim cenovnikom na ekranu.</li>
         </ul>
       </div>
       <div class="slike-dve">
@@ -527,13 +533,13 @@
       <div class="celina"><h3><i class="bi bi-calendar2-check"></i>Zakazivanje</h3><p>Preko sajta, telefonom ili na recepciji. Pacijent bira uslugu, a termin traje koliko i ta usluga — računa se iz stvarnog rasporeda lekara i zauzetosti sale.</p></div>
       <div class="celina"><h3><i class="bi bi-heart-pulse"></i>Rad lekara</h3><p>Karton kroz sva odeljenja, dijagnoze po MKB-10, terapija, kontrola i uput drugom lekaru. Izveštaj izlazi kao PDF sa memorandumom, pečatom i potpisom — ili na ekranu u ordinaciji.</p></div>
       <div class="celina"><h3><i class="bi bi-file-earmark-medical"></i>Specijalistički nalazi</h3><p>Strukturisani obrasci gde prazan list nije dovoljan: ultrazvuk srca sa 47 mera, ginekološki pregled i pregled trudnice, ultrazvuk vena obe noge koji unosi tehničar koji je snimao — uz priložene slike.</p></div>
-      <div class="celina"><h3><i class="bi bi-eyedropper"></i>Laboratorija</h3><p>Katalog od preko 1.200 analiza sa sopstvenim cenovnikom, bar kod nalepnica po epruveti i aparatu, rezultati sa referentnim vrednostima — vrednosti sa aparata stižu kao predlog koji laborant potvrđuje.</p></div>
+      <div class="celina"><h3><i class="bi bi-eyedropper"></i>Laboratorija</h3><p>Katalog od preko 1.200 analiza sa sopstvenim cenovnikom, bar kod nalepnica po epruveti i aparatu, rezultati sa referentnim vrednostima — vrednosti sa aparata stižu kao predlog koji laborant potvrđuje. Mikrobiologija sa antibiogramom.</p></div>
       <div class="celina"><h3><i class="bi bi-hospital"></i>Hirurški blok</h3><p>Raspored sala i obavezno odobrenje anesteziologa pre prijema pacijenta.</p></div>
       <div class="celina"><h3><i class="bi bi-house-heart"></i>Kućne posete</h3><p>Nalozi za teren, raspoređivanje tehničara, terapija preuzeta iz pacijentovog nalaza pri zakazivanju, materijal iz magacina ili iz apoteke sa kojom postoji ugovor, i obračun izlaska.</p></div>
       <div class="celina"><h3><i class="bi bi-cash-coin"></i>Naplata</h3><p>Delimično plaćanje, gotovina i kartica u istom računu, popusti i dugovanja kroz vreme. Novac ne prolazi kroz sistem — klinika naplaćuje svojom kasom, a sistem vodi evidenciju.</p></div>
       <div class="celina"><h3><i class="bi bi-receipt"></i>Fiskalni računi</h3><p>Dve kase — recepcija i laboratorija. Račun za svaku uplatu, i za ratu i na vratima pacijenta; refundacija je poseban dokument.</p></div>
       <div class="celina"><h3><i class="bi bi-safe"></i>Kasa u smeni</h3><p>Smena preuzima kasu brojanjem i isto tako je predaje. Razlika se nikad ne ispravlja tiho — traži napomenu. Novac za kusur se ne računa kao prihod.</p></div>
-      <div class="celina"><h3><i class="bi bi-box-seam"></i>Magacin</h3><p>Zalihe i prijem robe, sa automatskim razduženjem pri svakoj usluzi — i imenom ko je robu skinuo.</p></div>
+      <div class="celina"><h3><i class="bi bi-box-seam"></i>Magacin</h3><p>Zalihe i prijem robe, sa automatskim razduženjem pri svakoj usluzi i analizi — reagens po testu, kalibracija i kontrola — i imenom ko je robu skinuo.</p></div>
       <div class="celina"><h3><i class="bi bi-graph-up-arrow"></i>Uprava i finansije</h3><p>Promet po izvorima, učinak i zarada po lekaru, fiksni troškovi, nabavka iz apoteka kao trošak i tačka pokrića po usluzi.</p></div>
       <div class="celina"><h3><i class="bi bi-tools"></i>Oprema</h3><p>Servis i kalibracija sa rokovima, amortizacija i isplativost po aparatu.</p></div>
       <div class="celina"><h3><i class="bi bi-patch-check"></i>Kvalitet</h3><p>Incidenti i korektivne mere, kontrola kvaliteta u laboratoriji. Zapis se ne briše — traži se pri proveri.</p></div>
@@ -617,10 +623,10 @@
       <div><i class="bi bi-person-badge"></i><h3>Svako vidi svoje</h3><p>Prava po ulozi: laborant ne vidi finansije, recepcija ne menja lekarske izveštaje, pacijent vidi samo svoje termine i nalaze.</p></div>
       <div><i class="bi bi-phone-vibrate"></i><h3>Dvofaktorska prijava</h3><p>Kod iz aplikacije na telefonu uz lozinku, i automatska odjava kada se program ne koristi.</p></div>
       <div><i class="bi bi-journal-check"></i><h3>Trag pristupa kartonu</h3><p>Svako otvaranje kartona ostavlja zapis: ko, šta i kada. Izveštaj se piše tek kad termin počne; ranije otvaranje traži pisani razlog, koji ostaje u zapisu. Ocene pacijenata vidi isključivo uprava.</p></div>
-      <div><i class="bi bi-cloud-check"></i><h3>Rezervne kopije</h3><p>Prave se same — šifrovane, baza i prilozi zajedno — i ostaju kod vas. Oporavak ne dira postojeće podatke dok se kopija ne proveri.</p></div>
+      <div><i class="bi bi-cloud-check"></i><h3>Rezervne kopije</h3><p>Prave se same svake noći — šifrovane, baza i prilozi zajedno — na tri mesta, jedno u samoj klinici, uz potvrdu mejlom svakog jutra. Vraćanje je jedno dugme: kopija se prvo proveri, a ako program posle toga ne radi, sam se vraća na prethodno stanje.</p></div>
       <div><i class="bi bi-hdd-network"></i><h3>Podaci su vaši</h3><p>Sistem se postavlja na vaš server i vaš domen, i tu ostaje. Mi ne držimo vašu bazu niti kopiju vaših podataka.</p></div>
     </div>
-    <div class="beleska"><b>Nadogradnja</b>Pre svake izmene sistema pokrene se preko 2.500 automatskih provera, a svako pokretanje prebroji svaku tabelu pre i posle, pa provera ne ostavlja podatke za sobom. To ne znači da greške ne postoje — znači da izmena rađena za jednu ustanovu ne obara ono što već radi kod druge.</div>
+    <div class="beleska"><b>Nadogradnja</b>Pre svake izmene sistema pokrene se preko 6.000 automatskih provera, a svako pokretanje prebroji svaku tabelu pre i posle, pa provera ne ostavlja podatke za sobom. To ne znači da greške ne postoje — znači da izmena rađena za jednu ustanovu ne obara ono što već radi kod druge.</div>
   </div>
 </section>
 
