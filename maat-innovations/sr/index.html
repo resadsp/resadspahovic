@@ -358,7 +358,7 @@
 <section class="brojke" aria-label="Demo klinika u brojkama">
   <div class="sirina">
     <div class="brojka"><strong>9</strong><span>odeljenja sa cenovnicima</span></div>
-    <div class="brojka"><strong>8</strong><span>uloga — od recepcije do uprave</span></div>
+    <div class="brojka"><strong>9</strong><span>uloga — od recepcije do uprave</span></div>
     <div class="brojka"><strong>1.000+</strong><span>termina u probnoj klinici</span></div>
     <div class="brojka"><strong>0</strong><span>instalacija na računarima osoblja</span></div>
   </div>
@@ -419,6 +419,10 @@
           <li>Otkazan termin ili nedolazak odmah nudi pacijente sa liste čekanja za istu uslugu i lekara.</li>
           <li>Nedeljni raspored rada sa predlogom prve i druge smene; „Lekar kasni" pomera termine i obaveštava pacijente.</li>
           <li>Ekran se sam osvežava kad neko drugi nešto izmeni — bez F5.</li>
+          <li>Jedan pacijent, jedan karton: pri unosu se nude slični kartoni, a dupli se spajaju bez gubitka istorije.</li>
+          <li>Ambulanta bez pregleda — injekcija, infuzija, previjanje — uz osnov: naš pregled ili slika izveštaja drugog lekara.</li>
+          <li>Plaćanje na rate preko poslodavca ili sindikata (administrativna zabrana), po ugovoru sa firmom.</li>
+          <li>Hitan prijem: lekar dobija zvono na ekranu i potvrđuje da je pacijent primljen.</li>
         </ul>
       </div>
       <div class="prozor"><img src="../slike/ponuda/recepcija.webp" width="1440" height="900" loading="lazy" alt="Recepcija: raspored lekara po odeljenjima i sobama za ceo dan"></div>
@@ -457,7 +461,9 @@
           <li>Lot reagensa vodi do svakog nalaza i pacijenta; program kaže do kog dana treba naručiti nove reagense.</li>
           <li>Završena analiza sama skida reagens iz magacina (broj testova × količina po testu); kalibracija i kontrola vode se posebno, sa dnevnikom.</li>
           <li>Mikrobiološki nalaz: materijal, izolovano i antibiogram S/I/R po izolatu, urinokultura u istim tabelama — na posebnom papiru.</li>
-          <li>Biohemičar pregleda i potpisuje nalaz; partnerske laboratorije sa svojim cenovnikom na ekranu.</li>
+          <li>Uz svako polje unosa — raniji rezultati tog pacijenta, i naši i partnerski, sa grafikonom.</li>
+          <li>Opisne analize (npr. trombofilije, ANA) štampaju se bez jedinice i referentnog opsega — laboratorija to označi jednom kvačicom na analizi.</li>
+          <li>Biohemičar verifikuje gotove analize i dok se ostale još rade; kasnija izmena vraća nalog na verifikaciju. Partnerske laboratorije sa svojim cenovnikom na ekranu.</li>
         </ul>
       </div>
       <div class="slike-dve">
@@ -472,7 +478,11 @@
         <h3>Klinika u brojkama, svakog jutra</h3>
         <ul class="spisak">
           <li>Komandni centar: nenaplaćeni pregledi, zalihe ispod minimuma, kašnjenja u laboratoriji — po važnosti.</li>
-          <li>Finansije po odeljenju: prihod, materijal, honorari, dobit.</li>
+          <li>Finansije po odeljenju (P&amp;L): prihod, materijal, stvarni deo lekara i troškovi iz mesečnog troškovnika.</li>
+          <li>Troškovnik po mesecu: zakup, režije, plate po osobi, oprema — na teret klinike, laboratorije ili zajednički; poređenje meseci sa saldom.</li>
+          <li>Zabrane i sindikati: firme i ugovori, rate po mesecima, uplata se označi kad stigne od poslodavca.</li>
+          <li>Obaveze prema dobavljačima: šta dospeva i kada, šta je plaćeno, šta kasni.</li>
+          <li>Raspored sestara po nedeljama, sa međusmenom; odakle pacijenti dolaze — po kanalu i gradu.</li>
           <li>Honorari lekara po procentu, sa bonusima — obračun bez tabela.</li>
           <li>Cenovnici, katalog analiza, magacin, nabavka, oprema i kvalitet.</li>
           <li>Nalozi osoblja i evidencija svake izmene: ko, šta i kada.</li>
@@ -526,21 +536,25 @@
   <div class="sirina">
     <div class="zaglavlje">
       <span class="nadnaslov">Šta pokriva</span>
-      <h2>Dvadeset celina, jedan sistem.</h2>
+      <h2>Dvadeset četiri celine, jedan sistem.</h2>
       <p class="uvod">Svako radno mesto vidi ono što mu treba, a nijedan podatak se ne unosi dvaput. Manja ordinacija koristi prvih nekoliko; ustanova sa laboratorijom i salom koristi sve.</p>
     </div>
     <div class="celine">
-      <div class="celina"><h3><i class="bi bi-calendar2-check"></i>Zakazivanje</h3><p>Preko sajta, telefonom ili na recepciji. Pacijent bira uslugu, a termin traje koliko i ta usluga — računa se iz stvarnog rasporeda lekara i zauzetosti sale.</p></div>
+      <div class="celina"><h3><i class="bi bi-calendar2-check"></i>Zakazivanje</h3><p>Preko sajta, telefonom ili na recepciji. Pacijent bira uslugu, a termin traje koliko i ta usluga — računa se iz stvarnog rasporeda lekara i zauzetosti sale. Pomoćnik na stranici za zakazivanje predlaže odeljenje po tegobama.</p></div>
       <div class="celina"><h3><i class="bi bi-heart-pulse"></i>Rad lekara</h3><p>Karton kroz sva odeljenja, dijagnoze po MKB-10, terapija, kontrola i uput drugom lekaru. Izveštaj izlazi kao PDF sa memorandumom, pečatom i potpisom — ili na ekranu u ordinaciji.</p></div>
       <div class="celina"><h3><i class="bi bi-file-earmark-medical"></i>Specijalistički nalazi</h3><p>Strukturisani obrasci gde prazan list nije dovoljan: ultrazvuk srca sa 47 mera, ginekološki pregled i pregled trudnice, ultrazvuk vena obe noge koji unosi tehničar koji je snimao — uz priložene slike.</p></div>
       <div class="celina"><h3><i class="bi bi-eyedropper"></i>Laboratorija</h3><p>Katalog od preko 1.200 analiza sa sopstvenim cenovnikom, bar kod nalepnica po epruveti i aparatu, rezultati sa referentnim vrednostima — vrednosti sa aparata stižu kao predlog koji laborant potvrđuje. Mikrobiologija sa antibiogramom.</p></div>
       <div class="celina"><h3><i class="bi bi-hospital"></i>Hirurški blok</h3><p>Raspored sala i obavezno odobrenje anesteziologa pre prijema pacijenta.</p></div>
       <div class="celina"><h3><i class="bi bi-house-heart"></i>Kućne posete</h3><p>Nalozi za teren, raspoređivanje tehničara, terapija preuzeta iz pacijentovog nalaza pri zakazivanju, materijal iz magacina ili iz apoteke sa kojom postoji ugovor, i obračun izlaska.</p></div>
-      <div class="celina"><h3><i class="bi bi-cash-coin"></i>Naplata</h3><p>Delimično plaćanje, gotovina i kartica u istom računu, popusti i dugovanja kroz vreme. Novac ne prolazi kroz sistem — klinika naplaćuje svojom kasom, a sistem vodi evidenciju.</p></div>
+      <div class="celina"><h3><i class="bi bi-cash-coin"></i>Naplata</h3><p>Delimično plaćanje, gotovina i kartica u istom računu, popusti, rate preko poslodavca i dugovanja kroz vreme. Novac ne prolazi kroz sistem — klinika naplaćuje svojom kasom, a sistem vodi evidenciju.</p></div>
       <div class="celina"><h3><i class="bi bi-receipt"></i>Fiskalni računi</h3><p>Dve kase — recepcija i laboratorija. Račun za svaku uplatu, i za ratu i na vratima pacijenta; refundacija je poseban dokument.</p></div>
       <div class="celina"><h3><i class="bi bi-safe"></i>Kasa u smeni</h3><p>Smena preuzima kasu brojanjem i isto tako je predaje. Razlika se nikad ne ispravlja tiho — traži napomenu. Novac za kusur se ne računa kao prihod.</p></div>
       <div class="celina"><h3><i class="bi bi-box-seam"></i>Magacin</h3><p>Zalihe i prijem robe, sa automatskim razduženjem pri svakoj usluzi i analizi — reagens po testu, kalibracija i kontrola — i imenom ko je robu skinuo.</p></div>
-      <div class="celina"><h3><i class="bi bi-graph-up-arrow"></i>Uprava i finansije</h3><p>Promet po izvorima, učinak i zarada po lekaru, fiksni troškovi, nabavka iz apoteka kao trošak i tačka pokrića po usluzi.</p></div>
+      <div class="celina"><h3><i class="bi bi-graph-up-arrow"></i>Uprava i finansije</h3><p>Promet po izvorima, učinak i zarada po lekaru, P&amp;L po odeljenju, varijabilni trošak po odeljenju, nabavka iz apoteka kao trošak i tačka pokrića po usluzi.</p></div>
+      <div class="celina"><h3><i class="bi bi-journal-text"></i>Troškovi i obaveze</h3><p>Mesečni troškovnik — svaki trošak na teret klinike, laboratorije ili zajednički — i računi dobavljača sa valutom plaćanja, da se zna šta dospeva.</p></div>
+      <div class="celina"><h3><i class="bi bi-building-check"></i>Rate preko poslodavca</h3><p>Firme i sindikati sa ugovorom, pregled ili laboratorija na rate koje se odbijaju od plate; uprava označi svaku uplatu, a lekar dobija svoj deo kao i do sada.</p></div>
+      <div class="celina"><h3><i class="bi bi-bandaid"></i>Ambulanta</h3><p>Injekcija, infuzija ili previjanje bez pregleda — uz osnov (naš pregled ili slika tuđeg izveštaja) i sastav usluge koji sam skida materijal.</p></div>
+      <div class="celina"><h3><i class="bi bi-people"></i>Osoblje i smene</h3><p>Radno vreme lekara po nedeljama — bez njega nema zakazivanja — i nedeljni raspored sestara sa prvom, drugom i međusmenom.</p></div>
       <div class="celina"><h3><i class="bi bi-tools"></i>Oprema</h3><p>Servis i kalibracija sa rokovima, amortizacija i isplativost po aparatu.</p></div>
       <div class="celina"><h3><i class="bi bi-patch-check"></i>Kvalitet</h3><p>Incidenti i korektivne mere, kontrola kvaliteta u laboratoriji. Zapis se ne briše — traži se pri proveri.</p></div>
       <div class="celina"><h3><i class="bi bi-telephone"></i>Pozivi i lista čekanja</h3><p>Evidencija poziva, propušteni pozivi, koliko poziva postane termin i lista čekanja.</p></div>
@@ -575,21 +589,21 @@
     <div class="zaglavlje">
       <span class="nadnaslov">Pomoćnik</span>
       <h2>Odgovara iz vaših podataka — ili kaže da ne zna.</h2>
-      <p class="uvod">Pacijent koji je dobio nalaz obično zove recepciju da pita šta znači jedan broj. Sada pita sistem, u isto ono vreme kad mu je nalaz i stigao.</p>
+      <p class="uvod">Pacijent obično zove recepciju da pita kom lekaru da ide, koliko košta i kada se radi. Sada pita sistem — a pomoćnik na stranici za zakazivanje ga odmah uputi na pravo odeljenje.</p>
     </div>
     <div class="pomocnik">
       <div class="pomocnik-kartice">
-        <div><i class="bi bi-patch-question"></i><h3>Ne izmišlja</h3><p>Odgovara samo iz onoga što ustanova ima: usluge, cenovnik, lekari, termini tog pacijenta i njegovi nalazi. Kad podatak ne postoji, kaže da ne zna i uputi na recepciju — umesto da smisli odgovor koji zvuči tačno.</p></div>
-        <div><i class="bi bi-file-earmark-text"></i><h3>Objašnjava nalaz</h3><p>Pacijent otvori svoj PDF nalaz i dobije ga prepričanog običnim jezikom, uz referentne vrednosti. Ne postavlja dijagnozu i ne daje savet — kaže šta koji parametar znači i kada se javlja lekaru.</p></div>
+        <div><i class="bi bi-patch-question"></i><h3>Ne izmišlja</h3><p>Odgovara samo iz onoga što ustanova ima: usluge, cenovnik, lekari, radno vreme i termini tog pacijenta. Kad podatak ne postoji, kaže da ne zna i uputi na recepciju — umesto da smisli odgovor koji zvuči tačno.</p></div>
+        <div><i class="bi bi-signpost-split"></i><h3>Pomaže pri zakazivanju</h3><p>Na stranici za zakazivanje pacijent opiše tegobe i dobije predlog odeljenja; na znake za hitnu pomoć upućuje na 194. Zna adresu, parking i radno vreme. Radi po pravilima, ne po veštačkoj inteligenciji, i ništa ne pamti.</p></div>
         <div><i class="bi bi-hdd-rack"></i><h3>Ne izlazi iz ustanove</h3><p>Radi na sopstvenim ugrađivanjima, u bazi same ustanove. Nema poziva ka spoljnom modelu, nema pretplate po pitanju, i nijedan podatak pacijenta ne napušta server klinike.</p></div>
         <div><i class="bi bi-people"></i><h3>Radi i za osoblje</h3><p>Isti pomoćnik odgovara i na pitanja o radu ustanove — koje usluge postoje, koliko koštaju, kada radi koji lekar — pa recepcija ne mora da pamti cenovnik napamet.</p></div>
       </div>
       <figure>
-        <div class="telefon"><img src="../slike/27-pomocnik.webp" width="778" height="1366" loading="lazy" alt="Pomoćnik u portalu pacijenta"></div>
-        <figcaption>Odgovor uvek stoji na nečemu — na usluzi iz cenovnika, na terminu tog pacijenta ili na njegovom nalazu; ni na čemu drugom.</figcaption>
+        <div class="telefon"><img src="../slike/39-pomocnik-zakazivanje.webp" width="780" height="1688" loading="lazy" alt="Pomoćnik na stranici za zakazivanje: predlog odeljenja i upozorenje na hitno stanje"></div>
+        <figcaption>Proširene vene — predlog: vaskularna hirurgija, uz dugme za zakazivanje. Bol u grudima — ne zakazuje, nego „Pozovi 194“.</figcaption>
       </figure>
     </div>
-    <div class="beleska"><b>Stanje</b>Pomoćnik je u završnoj proveri i u demou još nije uključen; slika je iz ranije probe.</div>
+    <div class="beleska"><b>Stanje</b>Pomoćnik za zakazivanje radi u demou (kartica „Sajt klinike“ → zakazivanje). Pomoćnik za pitanja u portalu je u završnoj proveri i u demou još nije uključen. Tumačenje PDF nalaza je isključeno namerno, radi zaštite podataka o zdravlju.</div>
   </div>
 </section>
 
@@ -624,9 +638,9 @@
       <div><i class="bi bi-phone-vibrate"></i><h3>Dvofaktorska prijava</h3><p>Kod iz aplikacije na telefonu uz lozinku, i automatska odjava kada se program ne koristi.</p></div>
       <div><i class="bi bi-journal-check"></i><h3>Trag pristupa kartonu</h3><p>Svako otvaranje kartona ostavlja zapis: ko, šta i kada. Izveštaj se piše tek kad termin počne; ranije otvaranje traži pisani razlog, koji ostaje u zapisu. Ocene pacijenata vidi isključivo uprava.</p></div>
       <div><i class="bi bi-cloud-check"></i><h3>Rezervne kopije</h3><p>Prave se same svake noći — šifrovane, baza i prilozi zajedno — na tri mesta, jedno u samoj klinici, uz potvrdu mejlom svakog jutra. Vraćanje je jedno dugme: kopija se prvo proveri, a ako program posle toga ne radi, sam se vraća na prethodno stanje.</p></div>
-      <div><i class="bi bi-hdd-network"></i><h3>Podaci su vaši</h3><p>Sistem se postavlja na vaš server i vaš domen, i tu ostaje. Mi ne držimo vašu bazu niti kopiju vaših podataka.</p></div>
+      <div><i class="bi bi-hdd-network"></i><h3>Podaci su vaši</h3><p>Sistem se postavlja na vaš server i vaš domen, i tu ostaje. Mi ne držimo vašu bazu niti kopiju vaših podataka. Program ne učitava ništa sa tuđih servera (fontovi, biblioteke), a dnevnici ne beleže pretrage po imenu.</p></div>
     </div>
-    <div class="beleska"><b>Nadogradnja</b>Pre svake izmene sistema pokrene se preko 6.000 automatskih provera, a svako pokretanje prebroji svaku tabelu pre i posle, pa provera ne ostavlja podatke za sobom. To ne znači da greške ne postoje — znači da izmena rađena za jednu ustanovu ne obara ono što već radi kod druge.</div>
+    <div class="beleska"><b>Nadogradnja</b>Pre svake izmene sistema pokrene se preko 8.000 automatskih provera, a svako pokretanje prebroji svaku tabelu pre i posle, pa provera ne ostavlja podatke za sobom. To ne znači da greške ne postoje — znači da izmena rađena za jednu ustanovu ne obara ono što već radi kod druge.</div>
   </div>
 </section>
 
@@ -642,7 +656,7 @@
       <button type="button" role="tab" data-grupa="lekar">Lekar<span>5</span></button>
       <button type="button" role="tab" data-grupa="laboratorija">Laboratorija i teren<span>6</span></button>
       <button type="button" role="tab" data-grupa="pacijent">Pacijent i sajt<span>6</span></button>
-      <button type="button" role="tab" data-grupa="uprava">Uprava<span>6</span></button>
+      <button type="button" role="tab" data-grupa="uprava">Uprava<span>9</span></button>
       <button type="button" role="tab" data-grupa="ostalo">Sala, magacin, oprema<span>3</span></button>
     </div>
     <div class="galerija-grupa" data-grupa="recepcija" role="tabpanel">
@@ -696,6 +710,9 @@
         <figure><div class="prozor"><img src="../slike/14-finansije-pl.webp" width="1600" height="1000" loading="lazy" alt="Dobit po odeljenju"></div><figcaption><b>Dobit po odeljenju</b>Ne samo koliko je naplaćeno, nego i šta je ostalo — po odeljenju, sa troškom rada i materijala.</figcaption></figure>
         <figure><div class="prozor"><img src="../slike/19-ocene-pacijenata.webp" width="1600" height="1000" loading="lazy" alt="Ocene pacijenata"></div><figcaption><b>Ocene pacijenata</b>Ocenu vidi uprava, ne lekar o kome je reč — klinika i lekar se ocenjuju odvojeno, poređenje ide po periodima.</figcaption></figure>
         <figure><div class="prozor"><img src="../slike/18-audit-trag.webp" width="1600" height="1000" loading="lazy" alt="Evidencija pristupa"></div><figcaption><b>Evidencija pristupa</b>Svako gledanje u karton ostavlja trag — ime, vreme i šta je otvoreno. Trag se ne može obrisati iz aplikacije.</figcaption></figure>
+        <figure><div class="prozor"><img src="../slike/36-troskovi.webp" width="1600" height="1000" loading="lazy" alt="Troškovi po mesecu"></div><figcaption><b>Troškovi po mesecu</b>Svaki trošak sa svojom stavkom i na teret klinike, laboratorije ili zajednički — novi mesec počinje prazan, a poređenje pokazuje saldo.</figcaption></figure>
+        <figure><div class="prozor"><img src="../slike/37-zabrane.webp" width="1600" height="1000" loading="lazy" alt="Rate preko poslodavca"></div><figcaption><b>Rate preko poslodavca</b>Firma ili sindikat sa ugovorom, rate po mesecima — uprava označi uplatu kad stigne, i odmah se vidi ko još duguje.</figcaption></figure>
+        <figure><div class="prozor"><img src="../slike/38-obaveze.webp" width="1600" height="1000" loading="lazy" alt="Obaveze prema dobavljačima"></div><figcaption><b>Obaveze prema dobavljačima</b>Šta dospeva i kada: dospeli računi crveno, plaćeni sa datumom, zbir po dobavljaču.</figcaption></figure>
       </div>
     </div>
     <div class="galerija-grupa" data-grupa="ostalo" role="tabpanel">

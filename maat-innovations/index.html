@@ -358,7 +358,7 @@
 <section class="brojke" aria-label="The demo clinic in numbers">
   <div class="sirina">
     <div class="brojka"><strong>9</strong><span>departments with price lists</span></div>
-    <div class="brojka"><strong>8</strong><span>roles — from front desk to management</span></div>
+    <div class="brojka"><strong>9</strong><span>roles — from front desk to management</span></div>
     <div class="brojka"><strong>1,000+</strong><span>appointments in the demo clinic</span></div>
     <div class="brojka"><strong>0</strong><span>installs on staff computers</span></div>
   </div>
@@ -419,6 +419,10 @@
           <li>A cancellation or no-show at once offers patients from the waiting list for the same service and doctor.</li>
           <li>A weekly work schedule with suggested first and second shifts; „Doctor running late" moves the appointments and notifies the patients.</li>
           <li>The screen refreshes itself when someone else changes something — no F5.</li>
+          <li>One patient, one chart: similar charts are offered at entry, and duplicates are merged without losing history.</li>
+          <li>The treatment room without an examination — injections, infusions, dressings — on a stated basis: our own examination or a photo of another doctor's report.</li>
+          <li>Instalments through the patient's employer or union (payroll deduction), under a contract with the company.</li>
+          <li>Emergency admission: the doctor gets an alert on screen and confirms the patient was seen.</li>
         </ul>
       </div>
       <div class="prozor"><img src="slike/ponuda/recepcija.webp" width="1440" height="900" loading="lazy" alt="Front desk: the doctors' schedule by department and room for the whole day"></div>
@@ -457,7 +461,9 @@
           <li>Each reagent lot traces to every result and patient; the program says by which day new reagents must be ordered.</li>
           <li>A finished test takes its reagent out of stock on its own (tests × amount per test); calibration and control runs are logged separately.</li>
           <li>Microbiology reports: specimen, isolate and an S/I/R antibiogram per isolate, urine culture in the same tables — on a separate sheet.</li>
-          <li>The biochemist reviews and signs the report; partner laboratories with their own price list on screen.</li>
+          <li>Next to every entry field — the patient's earlier results, ours and partner laboratories', with a chart.</li>
+          <li>Descriptive tests (e.g. thrombophilia panels, ANA) print without a unit or reference range — the laboratory ticks this once on the test.</li>
+          <li>The biochemist verifies finished tests while the rest are still running; a later change sends the order back for verification. Partner laboratories with their own price list on screen.</li>
         </ul>
       </div>
       <div class="slike-dve">
@@ -472,7 +478,11 @@
         <h3>The clinic in numbers, every morning</h3>
         <ul class="spisak">
           <li>Command centre: unpaid examinations, stock below minimum, laboratory delays — ranked by importance.</li>
-          <li>Finance by department: revenue, materials, fees, profit.</li>
+          <li>Finance by department (P&amp;L): revenue, materials, the doctors' actual share and costs from the monthly cost book.</li>
+          <li>A monthly cost book: rent, utilities, salaries per person, equipment — charged to the clinic, the laboratory or shared; months compared with their balance.</li>
+          <li>Payroll deductions and unions: companies and contracts, instalments by month, each marked paid when the employer's transfer arrives.</li>
+          <li>Supplier invoices: what falls due and when, what is paid, what is overdue.</li>
+          <li>The nurses' weekly roster, with a mid-shift; where patients come from — by channel and town.</li>
           <li>Doctors' fees by percentage, with bonuses — calculated without spreadsheets.</li>
           <li>Price lists, test catalogue, stock, procurement, equipment and quality.</li>
           <li>Staff accounts and a record of every change: who, what and when.</li>
@@ -526,21 +536,25 @@
   <div class="sirina">
     <div class="zaglavlje">
       <span class="nadnaslov">What it covers</span>
-      <h2>Twenty modules, one system.</h2>
+      <h2>Twenty-four modules, one system.</h2>
       <p class="uvod">Every workstation sees what it needs, and nothing is entered twice. A small practice uses the first few; a clinic with a laboratory and a theatre uses all of them.</p>
     </div>
     <div class="celine">
-      <div class="celina"><h3><i class="bi bi-calendar2-check"></i>Scheduling</h3><p>Online, by phone or at the front desk. The patient picks the service and the slot lasts as long as that service takes — computed from the doctor's real schedule and theatre availability.</p></div>
+      <div class="celina"><h3><i class="bi bi-calendar2-check"></i>Scheduling</h3><p>Online, by phone or at the front desk. The patient picks the service and the slot lasts as long as that service takes — computed from the doctor's real schedule and theatre availability. A helper on the booking page suggests the department from the symptoms.</p></div>
       <div class="celina"><h3><i class="bi bi-heart-pulse"></i>Clinical work</h3><p>A chart across every department, ICD-10 diagnoses, therapy, follow-up and referrals between doctors. The report comes out as a PDF with letterhead, stamp and signature — or on a screen in the consulting room.</p></div>
       <div class="celina"><h3><i class="bi bi-file-earmark-medical"></i>Specialist reports</h3><p>Structured forms where a blank page is not enough: cardiac ultrasound with 47 measurements, gynaecology and pregnancy, vein mapping of both legs entered by the technician who did the scan — with the images attached.</p></div>
       <div class="celina"><h3><i class="bi bi-eyedropper"></i>Laboratory</h3><p>A catalogue of 1,200+ tests with its own price list, a barcode label per tube and analyser, results with reference ranges — values from the analyser arrive as a proposal the technician confirms. Microbiology with antibiograms.</p></div>
       <div class="celina"><h3><i class="bi bi-hospital"></i>Surgical unit</h3><p>Theatre scheduling, with anaesthetist clearance required before a patient is admitted.</p></div>
       <div class="celina"><h3><i class="bi bi-house-heart"></i>Home visits</h3><p>Field orders, technician dispatch, therapy taken from the patient's own report at booking, materials from stock or a contracted pharmacy, and call-out settlement.</p></div>
-      <div class="celina"><h3><i class="bi bi-cash-coin"></i>Billing</h3><p>Part payments, cash and card on the same invoice, discounts, and debt tracked over years. Money never passes through the system — the clinic takes payment at its own till and the system keeps the record.</p></div>
+      <div class="celina"><h3><i class="bi bi-cash-coin"></i>Billing</h3><p>Part payments, cash and card on the same invoice, discounts, payroll instalments, and debt tracked over years. Money never passes through the system — the clinic takes payment at its own till and the system keeps the record.</p></div>
       <div class="celina"><h3><i class="bi bi-receipt"></i>Fiscal receipts</h3><p>Two registers — front desk and laboratory. A receipt for every payment, instalments and doorstep collections included; a refund is its own document.</p></div>
       <div class="celina"><h3><i class="bi bi-safe"></i>Till by shift</h3><p>Each shift takes over the till by counting it and hands it over the same way. A difference is never corrected quietly — it needs a note. The change float never counts as revenue.</p></div>
       <div class="celina"><h3><i class="bi bi-box-seam"></i>Stock</h3><p>Inventory and goods receipt, with automatic deduction on every service and test — reagent per test, calibration and control — and the name of who took it out.</p></div>
-      <div class="celina"><h3><i class="bi bi-graph-up-arrow"></i>Management and finance</h3><p>Revenue by source, performance and earnings by doctor, fixed costs, pharmacy purchases as costs, and break-even per service.</p></div>
+      <div class="celina"><h3><i class="bi bi-graph-up-arrow"></i>Management and finance</h3><p>Revenue by source, performance and earnings by doctor, P&amp;L by department, variable cost per department, pharmacy purchases as costs, and break-even per service.</p></div>
+      <div class="celina"><h3><i class="bi bi-journal-text"></i>Costs and payables</h3><p>A monthly cost book — each cost charged to the clinic, the laboratory or shared — and supplier invoices with due dates, so you know what is falling due.</p></div>
+      <div class="celina"><h3><i class="bi bi-building-check"></i>Payroll instalments</h3><p>Companies and unions under contract; an examination or lab work paid in instalments deducted from salary. Management marks each transfer, and the doctor's share is paid as usual.</p></div>
+      <div class="celina"><h3><i class="bi bi-bandaid"></i>Treatment room</h3><p>An injection, infusion or dressing without an examination — with its basis (our examination or a photo of an outside report) and a service recipe that takes the materials off stock.</p></div>
+      <div class="celina"><h3><i class="bi bi-people"></i>Staff and shifts</h3><p>Doctors' working hours week by week — no hours, no booking — and the nurses' weekly roster with first, second and mid-shifts.</p></div>
       <div class="celina"><h3><i class="bi bi-tools"></i>Equipment</h3><p>Service and calibration with due dates, depreciation, and return per device.</p></div>
       <div class="celina"><h3><i class="bi bi-patch-check"></i>Quality</h3><p>Incidents and corrective actions, laboratory quality control. The log cannot be deleted — auditors ask for it.</p></div>
       <div class="celina"><h3><i class="bi bi-telephone"></i>Calls and waiting list</h3><p>Call log, missed calls, how many calls turn into appointments, and the waiting list.</p></div>
@@ -575,21 +589,21 @@
     <div class="zaglavlje">
       <span class="nadnaslov">The assistant</span>
       <h2>It answers from your data — or says it does not know.</h2>
-      <p class="uvod">A patient who receives a report usually phones the front desk to ask what one number means. Now they ask the system, at the moment the report arrives.</p>
+      <p class="uvod">Patients usually phone the front desk to ask which doctor to see, what it costs and when the clinic is open. Now they ask the system — and the helper on the booking page points them to the right department straight away.</p>
     </div>
     <div class="pomocnik">
       <div class="pomocnik-kartice">
-        <div><i class="bi bi-patch-question"></i><h3>It cannot invent</h3><p>It answers only from what the provider holds: services, prices, doctors, that patient's own appointments and reports. When the data is not there, it says so and points to the front desk, instead of producing an answer that merely sounds right.</p></div>
-        <div><i class="bi bi-file-earmark-text"></i><h3>It explains a report</h3><p>The patient opens their PDF report and gets it back in plain language, with the reference ranges. It does not diagnose and does not advise — it says what each value means and when to see the doctor.</p></div>
+        <div><i class="bi bi-patch-question"></i><h3>It cannot invent</h3><p>It answers only from what the provider holds: services, prices, doctors, opening hours and that patient's own appointments. When the data is not there, it says so and points to the front desk, instead of producing an answer that merely sounds right.</p></div>
+        <div><i class="bi bi-signpost-split"></i><h3>It helps with booking</h3><p>On the booking page the patient describes the symptoms and gets a suggested department; warning signs send them to the emergency number. It knows the address, parking and opening hours. It runs on rules, not AI, and stores nothing.</p></div>
         <div><i class="bi bi-hdd-rack"></i><h3>It never leaves the building</h3><p>It runs on in-house embeddings, inside the provider's own database. No call to an external model, no fee per question, and no patient data leaves the clinic's server.</p></div>
         <div><i class="bi bi-people"></i><h3>It works for the staff too</h3><p>The same assistant answers questions about how the provider works — which services exist, what they cost, which doctor works when — so the front desk does not have to know the price list by heart.</p></div>
       </div>
       <figure>
-        <div class="telefon"><img src="slike/27-pomocnik.webp" width="778" height="1366" loading="lazy" alt="The assistant in the patient portal"></div>
-        <figcaption>Every answer stands on something — a service from the price list, that patient's appointment, or their own report; never on anything else.</figcaption>
+        <div class="telefon"><img src="slike/39-pomocnik-zakazivanje.webp" width="780" height="1688" loading="lazy" alt="The booking helper: a suggested department and an emergency warning"></div>
+        <figcaption>Varicose veins — suggestion: vascular surgery, with a booking button. Chest pain — no booking, just “Call 194”.</figcaption>
       </figure>
     </div>
-    <div class="beleska"><b>Status</b>The assistant is in final testing and is not yet switched on in the demo; the screenshot is from an earlier trial.</div>
+    <div class="beleska"><b>Status</b>The booking helper is live in the demo (“Sajt klinike” card → booking). The question assistant in the portal is in final testing and not yet switched on in the demo. Reading PDF reports back to patients is switched off on purpose, to protect health data.</div>
   </div>
 </section>
 
@@ -624,9 +638,9 @@
       <div><i class="bi bi-phone-vibrate"></i><h3>Two-factor sign-in</h3><p>A code from an app on the phone alongside the password, and automatic sign-out when the program is idle.</p></div>
       <div><i class="bi bi-journal-check"></i><h3>Access trail on charts</h3><p>Every chart opened leaves a record: who, what and when. A report can be written only once the appointment has started; opening it earlier takes a written reason, which stays in the trail. Patient reviews are visible to management only.</p></div>
       <div><i class="bi bi-cloud-check"></i><h3>Backups</h3><p>They run on their own every night — encrypted, the database and attachments together — in three places, one inside the clinic, with an e-mail confirmation every morning. A restore is one button: the copy is verified first, and if the program does not come up afterwards, it rolls itself back.</p></div>
-      <div><i class="bi bi-hdd-network"></i><h3>The data is yours</h3><p>The system is installed on your server and your domain, and stays there. We do not hold your database or a copy of your data.</p></div>
+      <div><i class="bi bi-hdd-network"></i><h3>The data is yours</h3><p>The system is installed on your server and your domain, and stays there. We do not hold your database or a copy of your data. The program loads nothing from third-party servers (fonts, libraries), and the logs do not record searches by name.</p></div>
     </div>
-    <div class="beleska"><b>Updates</b>Over 6,000 automated checks run before any change ships, and each run counts every table before and after, so testing leaves no data behind. That does not mean bugs do not exist — it means work done for one clinic does not break what already works at another.</div>
+    <div class="beleska"><b>Updates</b>Over 8,000 automated checks run before any change ships, and each run counts every table before and after, so testing leaves no data behind. That does not mean bugs do not exist — it means work done for one clinic does not break what already works at another.</div>
   </div>
 </section>
 
@@ -642,7 +656,7 @@
       <button type="button" role="tab" data-grupa="lekar">Doctor<span>5</span></button>
       <button type="button" role="tab" data-grupa="laboratorija">Laboratory and field<span>6</span></button>
       <button type="button" role="tab" data-grupa="pacijent">Patient and website<span>6</span></button>
-      <button type="button" role="tab" data-grupa="uprava">Management<span>6</span></button>
+      <button type="button" role="tab" data-grupa="uprava">Management<span>9</span></button>
       <button type="button" role="tab" data-grupa="ostalo">Theatre, stock, equipment<span>3</span></button>
     </div>
     <div class="galerija-grupa" data-grupa="recepcija" role="tabpanel">
@@ -696,6 +710,9 @@
         <figure><div class="prozor"><img src="slike/14-finansije-pl.webp" width="1600" height="1000" loading="lazy" alt="Profit by department"></div><figcaption><b>Profit by department</b>Not only what was collected, but what was left — by department, with labour and materials.</figcaption></figure>
         <figure><div class="prozor"><img src="slike/19-ocene-pacijenata.webp" width="1600" height="1000" loading="lazy" alt="Patient ratings"></div><figcaption><b>Patient ratings</b>Management sees the rating, the doctor it concerns does not — clinic and doctor are rated separately, compared across periods.</figcaption></figure>
         <figure><div class="prozor"><img src="slike/18-audit-trag.webp" width="1600" height="1000" loading="lazy" alt="Access trail"></div><figcaption><b>Access trail</b>Every look into a medical record leaves a trace — name, time and what was opened. The trace cannot be deleted from the application.</figcaption></figure>
+        <figure><div class="prozor"><img src="slike/36-troskovi.webp" width="1600" height="1000" loading="lazy" alt="Monthly costs"></div><figcaption><b>Monthly costs</b>Every cost under its own heading, charged to the clinic, the laboratory or shared — a new month starts empty, and the comparison shows the balance.</figcaption></figure>
+        <figure><div class="prozor"><img src="slike/37-zabrane.webp" width="1600" height="1000" loading="lazy" alt="Payroll instalments"></div><figcaption><b>Payroll instalments</b>A company or union under contract, instalments by month — management marks each transfer as it arrives and sees at once who still owes.</figcaption></figure>
+        <figure><div class="prozor"><img src="slike/38-obaveze.webp" width="1600" height="1000" loading="lazy" alt="Supplier invoices"></div><figcaption><b>Supplier invoices</b>What falls due and when: overdue invoices in red, paid ones with the date, totals per supplier.</figcaption></figure>
       </div>
     </div>
     <div class="galerija-grupa" data-grupa="ostalo" role="tabpanel">
